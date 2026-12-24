@@ -106,6 +106,8 @@ I am looking for internships in **Cloud Security, DevSecOps, Cloud Engineering a
 
 <div align="center">
 
-![wave](https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Happy+Coding!;Let's+Build+Together!;Innovation+Never+Stops!)](https://git.io/typing-svg)
+
+![wave](https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer&animation=twinkling)
 
 </div>
