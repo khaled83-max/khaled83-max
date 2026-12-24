@@ -41,11 +41,19 @@ My focus is on building **secure, automated infrastructure**: hardening Linux sy
 
 ## Featured Projects
 
+### Cybersecurity
+
 | Project | Description | Stack |
 |:---|:---|:---|
-| [**Container Security Lab**](https://github.com/khaled83-max/container-security-lab) *(in progress)* | Docker security auditing and runtime anomaly detection, built in a team of two | Docker · Trivy · Falco · Python · ML |
-| **Phishing Guard** | Cross-browser extension detecting phishing and typosquatting | JavaScript · Safe Browsing API |
-| **MediAgent** | RAG-based medical assistant; led development in a team of three | LangChain · FAISS · Llama 3 · Streamlit |
+| [**Container Security SOC**](https://github.com/khaled83-max/container-security-soc) | Real-time Docker SOC with runtime monitoring, CVE auditing and ML network anomaly detection, built in a team of two | Docker · Falco · Trivy · Wazuh · Python (LOF) · Streamlit |
+| [**Smart Contract Security Lab**](https://github.com/khaled83-max/blockchain-project) | Six critical EVM vulnerabilities with proof-of-concept exploits and remediations | Ethereum · OpenZeppelin · JavaScript |
+| [**Phishing Guard**](https://github.com/khaled83-max/Phishing-Guard) | Cross-browser extension detecting phishing attempts in real time | JavaScript · Chrome MV3 · Firefox MV2 |
+
+### AI and IoT
+
+| Project | Description | Stack |
+|:---|:---|:---|
+| [**MediAgent**](https://github.com/khaled83-max/Projet-Agentic-Rag-Medi-Agent) | RAG-based medical assistant in French and English; led development in a team of three | LangChain · FAISS · Llama 3 · Streamlit |
 | **SAH Lilas** | Industrial IoT monitoring system deployed in a real industrial environment | Arduino · MQTT · Node-RED · InfluxDB · Grafana |
 
 ---
